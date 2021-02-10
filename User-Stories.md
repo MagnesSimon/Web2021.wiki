@@ -109,7 +109,7 @@ En tant qu'administrateur du site, je souhaite pouvoir supprimer un article de l
 
 En mode administrateur, lorsque je suis  sur la page "Liste des articles", si je clique sur un article, le détails de celui-ci s'affiche et un bouton est présent permettant de supprimer définitivement l'article de la liste. Lors du clic sur ce bouton, un avertissement apparait avec un message annonçant que cette action est définitive, un bouton est présent pour confirmer la décision. Lors du clic sur le deuxième bouton, l'article est supprimé de la liste.
 
-_Critères d'acceptation: _ <br>
+_Critères d'acceptation:_ <br>
 Cette fonctionnalité n'est accessible qu'en "mode administrateur".<br>
 Lorsqu'un article est supprimé, il n'apparait plus dans la liste des articles.<br>
 </details>
