@@ -31,3 +31,22 @@ Si l’un des champs n’est pas complet, le bouton de connexion n’est pas cli
 Si l’adresse mail n’est pas connue, le site affiche un pop-up avec l’information « mail inexistant vous devez créer un compte. ». <br>
 Si l’adresse est correcte, mais que le mot de passe est incorrect, le site affiche un pop-up avec l’information « mot de passe incorrect. ». <br>
 Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi et un bouton de déconnexion apparait.
+</details>
+
+### _**US03: Liste des produits**_<br>
+En tant qu'utilisateurs, je souhaite pouvoir visionner la liste des produits disponibles afin de savoir ce que la boulangerie propose.
+
+<details>
+<summary>Détails</summary>
+
+_Critère d'acceptation:_<br>
+L'accès à cette fonctionnalités ne nécessite pas d'être connecté. <br>
+Sur la page d'accueil, un bouton "listes des produits" est présent. Lorsque l'on clique sur celui-ci, l'utilisateur est redirigé vers une nouvelle page affichant une liste reprenant tout les produits proposé à la vente et à la commande dans la boulangerie. 
+
+La liste se présente sous la forme suivante: <br>
+pour chaque produit, il y a une image, avec le nom du produit en dessous, et le prix du produit à coté du nom.<br>
+Un petit bouton "+" se trouve également à coté de l'image, l'utilité de celui-ci est détaillé dans la user storie 4.
+
+En haut de la liste se trouve des onglets cliquable (un par catégorie) qui permettent de naviguer entre les différentes catégories de produit. (Pain, pâtisserie, viennoiserie, divers). 
+
+En haut de la page se trouve une barre de recherche permettant de chercher un produit en particulier.
