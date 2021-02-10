@@ -1,4 +1,4 @@
-### Types d'utilisateurs ### <br>
+### Types d'utilisateurs <br>
 Pour cette application, nous identifions différents type d'utilisateurs: 
 * L'utilisateur non connecté
 * L'utilisateurs connecté
