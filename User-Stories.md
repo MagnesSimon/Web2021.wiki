@@ -24,7 +24,7 @@ En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur le 
 
 <details>
 <Summary>Détails</summary>
-_Critère d'acceptation :_ <br>
+_Critère d'acceptation:_ <br>
 La connexion devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte ainsi qu'un bouton "inscription" redirigeant vers la page d'inscription. <br>
 Si l’un des champs n’est pas complet, le bouton de connexion n’est pas cliquable.<br>
 Si l’adresse mail n’est pas connue, le site affiche un pop-up avec l’information « mail inexistant vous devez créer un compte. ». <br>
