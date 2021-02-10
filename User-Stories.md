@@ -17,3 +17,16 @@ L'adresse mail et le numéro de téléphone seront unique dans la base de donné
 Si le formulaire n’est pas rempli correctement, le bouton "confirmer l'inscription" n’est pas cliquable. 
 En cas de problème au niveau de la complétion du formulaire, le site web affichera un pop-up contenant un message d’erreur.
 Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi 
+</details>
+
+### _**US02: Connexion<br>**_
+En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
+
+<details>
+<Summary>Détails</summary>
+_Critère d'acceptation :_ <br>
+La connexion devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte ainsi qu'un bouton "inscription" redirigeant vers la page d'inscription. <br>
+Si l’un des champs n’est pas complet, le bouton de connexion n’est pas cliquable.<br>
+Si l’adresse mail n’est pas connue, le site affiche un pop-up avec l’information « mail inexistant vous devez créer un compte. ». <br>
+Si l’adresse est correcte, mais que le mot de passe est incorrect, le site affiche un pop-up avec l’information « mot de passe incorrect. ». <br>
+Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi et un bouton de déconnexion apparait.
