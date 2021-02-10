@@ -1,5 +1,13 @@
 Welcome to the Web2021 wiki!
 
+Technologie : 
+
+ReactJs(frontend)
+
+NodeJs(backend)
+
+MySQL(BDD)
+
 Version : 
 
 node (14.15.4)
