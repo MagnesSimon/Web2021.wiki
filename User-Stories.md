@@ -8,7 +8,7 @@ Pour cette application, nous identifions différents type d'utilisateurs:
 En tant qu'utilisateur, je souhaite, lors de mon accès au site, arriver sur une page d'accueil afin d'avoir accès à toutes les fonctionnalités du site. 
 <details>
 <summary>Détails</summary>
-
+</details>
 ### _**US02: Liste des articles**_<br>
 En tant qu'utilisateurs, je souhaite pouvoir visionner la liste des articles disponibles afin de savoir ce que la boulangerie propose.
 
@@ -97,4 +97,4 @@ _Critère d'acceptation: _ <br>
 Cette fonctionnalité est accessible uniquement aux utilisateurs connecté en mode administrateur.<br>
 Le nom de l'article ne doit pas être déjà existant dans la liste d'article.<br>
 Touts les champs du formulaire doivent être remplis avec le bon type de données (int, char, ...).<br>
-<details> 
+</details> 
