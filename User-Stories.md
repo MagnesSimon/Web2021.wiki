@@ -96,7 +96,7 @@ Lorsque l'utilisateur est sur la page "Liste des article", un bouton "ajouter ar
 Un bouton "valider" est présent au bas du formulaire et permet de valider l'ajout de l'article dans la liste.
 
 _Critère d'acceptation:_ <br>
-Cette fonctionnalité est accessible uniquement aux utilisateurs connecté en mode administrateur.<br>
+Cette fonctionnalité est accessible et visible uniquement pour les utilisateurs connecté en mode administrateur.<br>
 Le nom de l'article ne doit pas être déjà existant dans la liste d'article.<br>
 Touts les champs du formulaire doivent être remplis avec le bon type de données (int, char, ...).<br>
 </details> 
