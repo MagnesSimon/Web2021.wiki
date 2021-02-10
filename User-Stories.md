@@ -8,7 +8,9 @@ Pour cette application, nous identifions différents type d'utilisateurs:
 En tant qu'utilisateur, je souhaite, lors de mon accès au site, arriver sur une page d'accueil afin d'avoir accès à toutes les fonctionnalités du site. 
 <details>
 <summary>Détails</summary>
+A définir
 </details>
+
 ### _**US02: Liste des articles**_<br>
 En tant qu'utilisateurs, je souhaite pouvoir visionner la liste des articles disponibles afin de savoir ce que la boulangerie propose.
 
