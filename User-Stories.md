@@ -4,7 +4,7 @@ Pour cette application, nous identifions différents type d'utilisateurs:
 * L'utilisateurs connecté
 * L'administrateur (rôle réservé à l'informaticien et au patron de la boulangerie)
 
-### _**US01: Inscription <br>**_
+### _**US01: Page d'accueil <br>**_
 En tant qu'utilisateur, je souhaite, lors de mon accès au site, arriver sur une page d'accueil afin d'avoir accès à toutes les fonctionnalités du site. 
 <details>
 <summary>Détails</summary>
