@@ -1,3 +1,10 @@
+### Types d'utilisateurs ### <br>
+Pour cette application, nous identifions différents type d'utilisateurs: 
+* L'utilisateur non connecté
+* L'utilisateurs connecté
+* L'administrateur (rôle réservé à l'informaticien et au patron de la boulangerie)
+
+
 ### _**US01: Inscription <br>**_
 En tant qu'utilisateur, je souhaite pouvoir m'inscrire afin de posséder un compte sur le site de la boulangerie. <br>
 <details>
@@ -45,8 +52,15 @@ Sur la page d'accueil, un bouton "listes des produits" est présent. Lorsque l'o
 
 La liste se présente sous la forme suivante: <br>
 pour chaque produit, il y a une image, avec le nom du produit en dessous, et le prix du produit à coté du nom.<br>
-Un petit bouton "+" se trouve également à coté de l'image, l'utilité de celui-ci est détaillé dans la user storie 4.
-
-En haut de la liste se trouve des onglets cliquable (un par catégorie) qui permettent de naviguer entre les différentes catégories de produit. (Pain, pâtisserie, viennoiserie, divers). 
-
+Un petit bouton "+" se trouve également à coté de l'image, l'utilité de celui-ci est détaillé dans la user storie 4.<br>
+En haut de la liste se trouve des onglets cliquable (un par catégorie) qui permettent de naviguer entre les différentes catégories de produit. (Pain, pâtisserie, viennoiserie, divers). <br>
 En haut de la page se trouve une barre de recherche permettant de chercher un produit en particulier.
+</details>
+
+### _**US04: Ajout au panier**_<br>
+En tant qu'utilisateur, je souhaite pouvoir, depuis la liste des produits, ajouter un produit à mon panier afin de préparer ma commande.
+
+<details>
+<summary>Détails</summary>
+
+_Critère d'acceptation:_<br>
