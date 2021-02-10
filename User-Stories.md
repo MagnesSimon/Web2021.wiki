@@ -4,8 +4,30 @@ Pour cette application, nous identifions différents type d'utilisateurs:
 * L'utilisateurs connecté
 * L'administrateur (rôle réservé à l'informaticien et au patron de la boulangerie)
 
-
 ### _**US01: Inscription <br>**_
+En tant qu'utilisateur, je souhaite, lors de mon accès au site, arriver sur une page d'accueil afin d'avoir accès à toutes les fonctionnalités du site. 
+<details>
+<summary>Détails</summary>
+
+### _**US02: Liste des articles**_<br>
+En tant qu'utilisateurs, je souhaite pouvoir visionner la liste des articles disponibles afin de savoir ce que la boulangerie propose.
+
+<details>
+<summary>Détails</summary> 
+
+La liste se présente sous la forme suivante: <br>
+pour chaque article, il y a une image, avec le nom de l'article en dessous, et le prix de l'article à coté du nom.<br>
+Un petit bouton "+" se trouve également à coté de l'image, l'utilité de celui-ci est détaillé dans la user storie 4.<br>
+En haut de la liste se trouve des onglets cliquable (un par catégorie) qui permettent de naviguer entre les différentes catégories d'articles (Pain, pâtisserie, viennoiserie, divers). <br>
+En haut de la page se trouve une barre de recherche permettant de chercher un article en particulier.
+
+_Critère d'acceptation:_<br>
+L'accès à cette fonctionnalités ne nécessite pas d'être connecté. <br>
+Sur la page d'accueil, un bouton "listes des articles " est présent. Lorsque l'on clique sur celui-ci, l'utilisateur est redirigé vers une nouvelle page affichant une liste reprenant tout les articles proposé à la vente et à la commande dans la boulangerie.
+</details>
+
+
+### _**US03: Inscription <br>**_
 En tant qu'utilisateur, je souhaite pouvoir m'inscrire afin de posséder un compte sur le site de la boulangerie. <br>
 <details>
 <Summary>Détails</summary>
@@ -26,41 +48,53 @@ En cas de problème au niveau de la complétion du formulaire, le site web affic
 Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi 
 </details>
 
-### _**US02: Connexion<br>**_
+### _**US04: Connexion<br>**_
 En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
 
 <details>
 <Summary>Détails</summary>
 
+La connexion devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte ainsi qu'un bouton "inscription" redirigeant vers la page d'inscription.
+
 _Critère d'acceptation:_<br>
-La connexion devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte ainsi qu'un bouton "inscription" redirigeant vers la page d'inscription. <br>
 Si l’un des champs n’est pas complet, le bouton de connexion n’est pas cliquable.<br>
 Si l’adresse mail n’est pas connue, le site affiche un pop-up avec l’information « mail inexistant vous devez créer un compte. ». <br>
 Si l’adresse est correcte, mais que le mot de passe est incorrect, le site affiche un pop-up avec l’information « mot de passe incorrect. ». <br>
-Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi et un bouton de déconnexion apparait.
+Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi et un bouton de déconnexion apparait.<br>
+Si je me connecte avec un compte dit "administrateur", je deviens un utilisateur de type "administrateur du site" et ai accès aux fonctionnalité réservée à ce type d'utilisateur.
 </details>
 
-### _**US03: Liste des produits**_<br>
-En tant qu'utilisateurs, je souhaite pouvoir visionner la liste des produits disponibles afin de savoir ce que la boulangerie propose.
+
+
+### _**US05: Ajout au panier**_<br>
+En tant qu'utilisateur, je souhaite pouvoir, depuis la liste des articles , ajouter un article à mon panier afin de préparer ma commande.
 
 <details>
 <summary>Détails</summary>
 
-_Critère d'acceptation:_<br>
-L'accès à cette fonctionnalités ne nécessite pas d'être connecté. <br>
-Sur la page d'accueil, un bouton "listes des produits" est présent. Lorsque l'on clique sur celui-ci, l'utilisateur est redirigé vers une nouvelle page affichant une liste reprenant tout les produits proposé à la vente et à la commande dans la boulangerie. 
+Depuis la page "liste des articles", un bouton "+" est présent à coté de chaque article, lors du clic sur un de ces boutons, une petite fenêtre se dévoile permettant d'entré une quantité à commander ainsi qu'un champ ou il est possible de laisser un commentaire si voulu. Un bouton "confirmer" est présent et a pour but de valider l'ajout au panier.
 
-La liste se présente sous la forme suivante: <br>
-pour chaque produit, il y a une image, avec le nom du produit en dessous, et le prix du produit à coté du nom.<br>
-Un petit bouton "+" se trouve également à coté de l'image, l'utilité de celui-ci est détaillé dans la user storie 4.<br>
-En haut de la liste se trouve des onglets cliquable (un par catégorie) qui permettent de naviguer entre les différentes catégories de produit. (Pain, pâtisserie, viennoiserie, divers). <br>
-En haut de la page se trouve une barre de recherche permettant de chercher un produit en particulier.
+_Critère d'acceptation:_<br>
+Si, lors de l'interaction avec le bouton servant à la confirmation de l'ajout au panier, l'utilisateur n'est pas connecté, il est redirigé vers la page de connexion afin de se connecter. Lorsque la connexion est validée, il est redirigé vers la page de la liste des articles et sa sélection pour son panier à été prise en compte.
 </details>
 
-### _**US04: Ajout au panier**_<br>
-En tant qu'utilisateur, je souhaite pouvoir, depuis la liste des produits, ajouter un produit à mon panier afin de préparer ma commande.
+### _**US06: Ajout d'article à la liste**_<br>
+En tant qu'administrateur du site, je souhaite pouvoir ajouter un article dans la liste des articles déjà existant afin de proposer plus de choix à mes clients.
 
 <details>
 <summary>Détails</summary>
 
-_Critère d'acceptation:_<br>
+Lorsque l'utilisateur est sur la page "Liste des article", un bouton "ajouter article" est présent. Lorsque l'on interagit avec ce bouton, un formulaire apparaît avec les champs suivants: 
+* Nom de l'article
+* Description de l'article
+* Photo de l'article
+* Prix 
+* Catégorie
+
+Un bouton "valider" est présent au bas du formulaire et permet de valider l'ajout de l'article dans la liste.
+
+_Critère d'acceptation: _ <br>
+Cette fonctionnalité est accessible uniquement aux utilisateurs connecté en mode administrateur.<br>
+Le nom de l'article ne doit pas être déjà existant dans la liste d'article.<br>
+Touts les champs du formulaire doivent être remplis avec le bon type de données (int, char, ...).<br>
+<details> 
