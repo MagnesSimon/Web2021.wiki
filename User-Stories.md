@@ -178,6 +178,7 @@ Chaque élément de la liste donne les informations suivantes:
 * Heure de passage de la commande.
 * Tranche horaire de retrait de la commande.
 * Coordonnées de la personne qui passe la commande. (Nom, prénom, mail, téléphone non obligatoire). 
+* L'état de la commande (en cours, terminé, prise par le client)
 
 Lorsque l'administrateur clique sur une commande, une fenêtre s'ouvre affichant les détails de cette commande (Les articles commandés, leurs quantités, les commentaires éventuels).
 
@@ -185,3 +186,24 @@ _Critères d'acceptation_ <br>
 L'utilisateur doit être connecté avec un compte administrateur pour accéder à l'onglet "Liste des commandes". <br>
 
 </details>
+
+***
+
+### _**US11: Changer l'état d'une commande**_<br>
+En tant qu'administrateur, je souhaite pouvoir changer l'état d'une commande afin de savoir si une commande est préparée ou non.
+
+<details>
+<summary>Détails</summary>
+
+Dans la liste des commande, lorsque l'on clique sur la case "état de la commande", une fenêtre apparait avec un champ radio avec trois possibilités:
+* Non préparée
+* Prête
+* Retirée par le client
+
+_Critères d'acceptation:_ <br>
+De base, les nouvelles commandes sont dans l'état "Non préparée".
+Chaque jour, à une heure précise (fermeture de la boulangerie), les commandes dans l'état "Retirée par le client" sont supprimées du système.
+
+</details>
+
+***
