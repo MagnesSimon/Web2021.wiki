@@ -108,7 +108,25 @@ Si, lors de l'interaction avec le bouton servant à la confirmation de l'ajout a
 
 ***
 
-### _**US07: Ajout d'article à la liste**_<br>
+### _**US07: Valider la commande **_<br>
+En tant qu'utilisateur connecté, je souhaite pouvoir envoyé la commande de mon "panier" au boulanger afin de valider ma commande.
+
+<details>
+<summary>Détails</summary>
+Lorsque l'on est dans son panier, un bouton "Commander" est disponible et lorsque l'on clique dessus, nous avons une fenêtre s'ouvre affichant un récapitulatif des articles commandé, leurs quantité et le prix de chaque articles, ainsi que le prix total.<br>
+Un calendrier est présent pour que l'utilisateur sélectionne un jour de retrait de la commande.<br>
+Au bas du récapitulatif, se trouve champ radio permettant de choisir la tranche horaire (périodes de 1h) ou l'utilisateur souhaite venir retirer sa commande à la boulangerie.<br>
+Au bas de la fenêtre, un bouton valider est présent. Lorsque l'on clique sur "Valider", La commande est envoyée vers la base de données.
+
+_Critères d'acceptation_ <br>
+L'utilisateur doit être connecté. <br>
+Le panier doit contenir au moins un élément. <br>
+Un tranche horaire doit être sélectionnée afin de pouvoir cliqué sur le bouton "Valider".
+</details>
+
+***
+
+### _**US08: Ajout d'article à la liste**_<br>
 En tant qu'administrateur du site, je souhaite pouvoir ajouter un article dans la liste des articles déjà existant afin de proposer plus de choix à mes clients.
 
 <details>
@@ -131,7 +149,7 @@ Touts les champs du formulaire doivent être remplis avec le bon type de donnée
 
 ***
 
-### _**US08: Suppression d'article à la liste**_<br>
+### _**US09: Suppression d'article à la liste**_<br>
 En tant qu'administrateur du site, je souhaite pouvoir supprimer un article de la liste des articles afin de ne plus le proposer à mes clients.
 
 <details>
@@ -142,4 +160,25 @@ En mode administrateur, lorsque je suis  sur la page "Liste des articles", si je
 _Critères d'acceptation:_ <br>
 Cette fonctionnalité n'est accessible qu'en "mode administrateur".<br>
 Lorsqu'un article est supprimé, il n'apparait plus dans la liste des articles.<br>
+</details>
+
+***
+
+### _**US10: Liste des commandes **_<br>
+En tant qu'administrateur, je souhaite avoir une liste des commandes qui ont été effectuée afin de préparer ces commandes.
+<details>
+<summary>Détails</summary>
+Lorsque l'on est connecté en mode "administrateur" sur le site, un onglet supplémentaire "Listes des commandes" apparaît dans la barre de navigation. <br>
+Dans cet onglet, sera affiché sous forme de liste, toutes les commandes qui ont été effectuée sous forme de liste. Les commandes sont trié par ordre chronologique de quand elles ont été effectuées. <br>
+Chaque élément de la liste donne les informations suivantes:
+* Jour de retrait de la commande.
+* Heure de passage de la commande.
+* Tranche horaire de retrait de la commande.
+* Coordonnées de la personne qui passe la commande. (Nom, prénom, mail, téléphone non obligatoire). 
+
+Lorsque l'administrateur clique sur une commande, une fenêtre s'ouvre affichant les détails de cette commande (Les articles commandés, leurs quantités, les commentaires éventuels).
+
+_Critères d'acceptation_ <br>
+L'utilisateur doit être connecté avec un compte administrateur pour accéder à l'onglet "Liste des commandes". <br>
+
 </details>
