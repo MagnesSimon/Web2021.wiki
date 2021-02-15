@@ -173,11 +173,11 @@ En tant qu'administrateur, je souhaite avoir une liste des commandes qui ont ét
 
 Lorsque l'on est connecté en mode "administrateur" sur le site, un onglet supplémentaire "Listes des commandes" apparaît dans la barre de navigation. <br>
 Dans cet onglet, sera affiché sous forme de liste, toutes les commandes qui ont été effectuée sous forme de liste. Les commandes sont trié par ordre chronologique de quand elles ont été effectuées. <br>
-Chaque élément de la liste donne les informations suivantes:
-*Jour de retrait de la commande.
-*Heure de passage de la commande.
-*Tranche horaire de retrait de la commande.
-*Coordonnées de la personne qui passe la commande. (Nom, prénom, mail, téléphone non obligatoire). 
+Chaque élément de la liste donne les informations suivantes: 
+* Jour de retrait de la commande.
+* Heure de passage de la commande.
+* Tranche horaire de retrait de la commande.
+* Coordonnées de la personne qui passe la commande. (Nom, prénom, mail, téléphone non obligatoire). 
 
 Lorsque l'administrateur clique sur une commande, une fenêtre s'ouvre affichant les détails de cette commande (Les articles commandés, leurs quantités, les commentaires éventuels).
 
