@@ -18,9 +18,12 @@ En tant qu'utilisateur non connecté, je souhaite avoir une barre de navigation 
 <details>
 <summary>Détails</summary>
 Sur la haut de la page d'accueil, il y aura une barre de navigation contenant tous les onglets du site. Lorsque l'on clique sur un onglet, on est redirigé vers cette partie du site.
+
+_Critères d'acceptation_ <br>
+La barre de navigation doit toujours être présentes dans le haut de l'écran, même lorsque l'on scroll.
 </details>
 
-### _**US02: Liste des articles**_<br>
+### _**US03: Liste des articles**_<br>
 En tant qu'utilisateurs, je souhaite pouvoir visionner la liste des articles disponibles afin de savoir ce que la boulangerie propose.
 
 <details>
@@ -38,7 +41,7 @@ Sur la page d'accueil, un bouton "listes des articles " est présent. Lorsque l'
 </details>
 
 
-### _**US03: Inscription <br>**_
+### _**US04: Inscription <br>**_
 En tant qu'utilisateur, je souhaite pouvoir m'inscrire afin de posséder un compte sur le site de la boulangerie. <br>
 <details>
 <Summary>Détails</summary>
@@ -59,7 +62,7 @@ En cas de problème au niveau de la complétion du formulaire, le site web affic
 Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi 
 </details>
 
-### _**US04: Connexion<br>**_
+### _**US05: Connexion<br>**_
 En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
 
 <details>
@@ -77,7 +80,7 @@ Si je me connecte avec un compte dit "administrateur", je deviens un utilisateur
 
 
 
-### _**US05: Ajout au panier**_<br>
+### _**US06: Ajout au panier**_<br>
 En tant qu'utilisateur, je souhaite pouvoir, depuis la liste des articles , ajouter un article à mon panier afin de préparer ma commande.
 
 <details>
@@ -89,7 +92,7 @@ _Critère d'acceptation:_<br>
 Si, lors de l'interaction avec le bouton servant à la confirmation de l'ajout au panier, l'utilisateur n'est pas connecté, il est redirigé vers la page de connexion afin de se connecter. Lorsque la connexion est validée, il est redirigé vers la page de la liste des articles et sa sélection pour son panier à été prise en compte.
 </details>
 
-### _**US06: Ajout d'article à la liste**_<br>
+### _**US07: Ajout d'article à la liste**_<br>
 En tant qu'administrateur du site, je souhaite pouvoir ajouter un article dans la liste des articles déjà existant afin de proposer plus de choix à mes clients.
 
 <details>
@@ -110,7 +113,7 @@ Le nom de l'article ne doit pas être déjà existant dans la liste d'article.<b
 Touts les champs du formulaire doivent être remplis avec le bon type de données (int, char, ...).<br>
 </details> 
 
-### _**US07: Suppression d'article à la liste**_<br>
+### _**US08: Suppression d'article à la liste**_<br>
 En tant qu'administrateur du site, je souhaite pouvoir supprimer un article de la liste des articles afin de ne plus le proposer à mes clients.
 
 <details>
