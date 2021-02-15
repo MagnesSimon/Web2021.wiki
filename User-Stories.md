@@ -108,11 +108,12 @@ Si, lors de l'interaction avec le bouton servant à la confirmation de l'ajout a
 
 ***
 
-### _**US07: Valider la commande **_<br>
+### _**US07: Valider la commande**_<br>
 En tant qu'utilisateur connecté, je souhaite pouvoir envoyé la commande de mon "panier" au boulanger afin de valider ma commande.
 
 <details>
 <summary>Détails</summary>
+
 Lorsque l'on est dans son panier, un bouton "Commander" est disponible et lorsque l'on clique dessus, nous avons une fenêtre s'ouvre affichant un récapitulatif des articles commandé, leurs quantité et le prix de chaque articles, ainsi que le prix total.<br>
 Un calendrier est présent pour que l'utilisateur sélectionne un jour de retrait de la commande.<br>
 Au bas du récapitulatif, se trouve champ radio permettant de choisir la tranche horaire (périodes de 1h) ou l'utilisateur souhaite venir retirer sa commande à la boulangerie.<br>
@@ -164,17 +165,19 @@ Lorsqu'un article est supprimé, il n'apparait plus dans la liste des articles.<
 
 ***
 
-### _**US10: Liste des commandes **_<br>
+### _**US10: Liste des commandes**_<br>
 En tant qu'administrateur, je souhaite avoir une liste des commandes qui ont été effectuée afin de préparer ces commandes.
+
 <details>
 <summary>Détails</summary>
+
 Lorsque l'on est connecté en mode "administrateur" sur le site, un onglet supplémentaire "Listes des commandes" apparaît dans la barre de navigation. <br>
 Dans cet onglet, sera affiché sous forme de liste, toutes les commandes qui ont été effectuée sous forme de liste. Les commandes sont trié par ordre chronologique de quand elles ont été effectuées. <br>
 Chaque élément de la liste donne les informations suivantes:
-* Jour de retrait de la commande.
-* Heure de passage de la commande.
-* Tranche horaire de retrait de la commande.
-* Coordonnées de la personne qui passe la commande. (Nom, prénom, mail, téléphone non obligatoire). 
+*Jour de retrait de la commande.
+*Heure de passage de la commande.
+*Tranche horaire de retrait de la commande.
+*Coordonnées de la personne qui passe la commande. (Nom, prénom, mail, téléphone non obligatoire). 
 
 Lorsque l'administrateur clique sur une commande, une fenêtre s'ouvre affichant les détails de cette commande (Les articles commandés, leurs quantités, les commentaires éventuels).
 
