@@ -8,7 +8,16 @@ Pour cette application, nous identifions différents type d'utilisateurs:
 En tant qu'utilisateur, je souhaite, lors de mon accès au site, arriver sur une page d'accueil afin d'avoir accès à toutes les fonctionnalités du site. 
 <details>
 <summary>Détails</summary>
-A définir
+Cette page d'accueil sera une page vitrine contenant toutes les informations concernant la boulangerie. (Adresse, horaires, présentation du lieu, ...).
+Elle contiendra également la barre de navigation permettant de naviguer sur le site. <br>
+Le design de cette page d'accueil sera moderne et joli.
+</details>
+
+### _**US02: Barre de navigation <br>**_
+En tant qu'utilisateur non connecté, je souhaite avoir une barre de navigation afin de naviguer à ma guise sur le site.
+<details>
+<summary>Détails</summary>
+Sur la haut de la page d'accueil, il y aura une barre de navigation contenant tous les onglets du site. Lorsque l'on clique sur un onglet, on est redirigé vers cette partie du site.
 </details>
 
 ### _**US02: Liste des articles**_<br>
