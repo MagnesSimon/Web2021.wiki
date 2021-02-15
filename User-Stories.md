@@ -4,24 +4,35 @@ Pour cette application, nous identifions différents type d'utilisateurs:
 * L'utilisateurs connecté
 * L'administrateur (rôle réservé à l'informaticien et au patron de la boulangerie)
 
+***
+
 ### _**US01: Page d'accueil <br>**_
 En tant qu'utilisateur, je souhaite, lors de mon accès au site, arriver sur une page d'accueil afin d'avoir accès à toutes les fonctionnalités du site. 
 <details>
 <summary>Détails</summary>
 Cette page d'accueil sera une page vitrine contenant toutes les informations concernant la boulangerie. (Adresse, horaires, présentation du lieu, ...).
 Elle contiendra également la barre de navigation permettant de naviguer sur le site. <br>
-Le design de cette page d'accueil sera moderne et joli.
+Le design de cette page d'accueil sera moderne et joli.<br>
+
+_Critères d'acceptation_ <br>
+La connexion n'est pas obligatoire.<br>
+
 </details>
+
+***
 
 ### _**US02: Barre de navigation <br>**_
 En tant qu'utilisateur non connecté, je souhaite avoir une barre de navigation afin de naviguer à ma guise sur le site.
 <details>
 <summary>Détails</summary>
-Sur la haut de la page d'accueil, il y aura une barre de navigation contenant tous les onglets du site. Lorsque l'on clique sur un onglet, on est redirigé vers cette partie du site.
+Sur la haut de la page d'accueil, il y aura une barre de navigation contenant tous les onglets du site. Lorsque l'on clique sur un onglet, on est redirigé vers cette partie du site.<br>
 
 _Critères d'acceptation_ <br>
-La barre de navigation doit toujours être présentes dans le haut de l'écran, même lorsque l'on scroll.
+La barre de navigation doit toujours être présentes dans le haut de l'écran, même lorsque l'on scroll.<br>
+Si on essaie d'accéder à une page qui nécessite d'être connecté, on est redirigé vers la page de connexion, avec un message indiquant qu'il est nécessaire d'être connecté pour accéder à cette page.<br> 
 </details>
+
+***
 
 ### _**US03: Liste des articles**_<br>
 En tant qu'utilisateurs, je souhaite pouvoir visionner la liste des articles disponibles afin de savoir ce que la boulangerie propose.
@@ -40,6 +51,7 @@ L'accès à cette fonctionnalités ne nécessite pas d'être connecté. <br>
 Sur la page d'accueil, un bouton "listes des articles " est présent. Lorsque l'on clique sur celui-ci, l'utilisateur est redirigé vers une nouvelle page affichant une liste reprenant tout les articles proposé à la vente et à la commande dans la boulangerie.
 </details>
 
+***
 
 ### _**US04: Inscription <br>**_
 En tant qu'utilisateur, je souhaite pouvoir m'inscrire afin de posséder un compte sur le site de la boulangerie. <br>
@@ -62,6 +74,8 @@ En cas de problème au niveau de la complétion du formulaire, le site web affic
 Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi 
 </details>
 
+***
+
 ### _**US05: Connexion<br>**_
 En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
 
@@ -78,7 +92,7 @@ Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lo
 Si je me connecte avec un compte dit "administrateur", je deviens un utilisateur de type "administrateur du site" et ai accès aux fonctionnalité réservée à ce type d'utilisateur.
 </details>
 
-
+***
 
 ### _**US06: Ajout au panier**_<br>
 En tant qu'utilisateur, je souhaite pouvoir, depuis la liste des articles , ajouter un article à mon panier afin de préparer ma commande.
@@ -91,6 +105,8 @@ Depuis la page "liste des articles", un bouton "+" est présent à coté de chaq
 _Critère d'acceptation:_<br>
 Si, lors de l'interaction avec le bouton servant à la confirmation de l'ajout au panier, l'utilisateur n'est pas connecté, il est redirigé vers la page de connexion afin de se connecter. Lorsque la connexion est validée, il est redirigé vers la page de la liste des articles et sa sélection pour son panier à été prise en compte.
 </details>
+
+***
 
 ### _**US07: Ajout d'article à la liste**_<br>
 En tant qu'administrateur du site, je souhaite pouvoir ajouter un article dans la liste des articles déjà existant afin de proposer plus de choix à mes clients.
@@ -112,6 +128,8 @@ Cette fonctionnalité est accessible et visible uniquement pour les utilisateurs
 Le nom de l'article ne doit pas être déjà existant dans la liste d'article.<br>
 Touts les champs du formulaire doivent être remplis avec le bon type de données (int, char, ...).<br>
 </details> 
+
+***
 
 ### _**US08: Suppression d'article à la liste**_<br>
 En tant qu'administrateur du site, je souhaite pouvoir supprimer un article de la liste des articles afin de ne plus le proposer à mes clients.
