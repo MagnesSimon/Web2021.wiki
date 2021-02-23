@@ -2,6 +2,17 @@
 
 Pour le backend, nous avons décidé d'utiliser le framework NodeJs pour les raisons suivantes:
 
+* NodeJs est une technologie simple à prendre en main de base, utilisaton le langage Javascript. Ayant déjà développer en javascript par le passé, cela nous permet de ne pas devoir réapprendre tout un nouveau langage et nous offre un gain de temps de développement. 
+
+* Le fait d'utiliser pour le frontend et le backend deux technologies Javascript nous permet la réutilisation de code et une dvision des tâches plus simple au sein du groupe.
+
+* NodeJs est apprécié pour sa rapidité. Il utilise la version 8 du moteur développé par google qui permet de compiler très rapidement le javascript en code machine natif. Les tâches interagissant avec une base de données, les lectures/écritures dans les fichiers et les connexions réseaux sont plus rapide avec NodeJs plutôt qu'avec leurs concurrents.
+
+* NodeJs possède une communauté très active, ce qui permet de trouver facilement et rapidement des solutions lorsque nous nous heurtons à un obstacle. De plus, NodeJs possède un gestionnaire de Node package (NPM) comprenant plus de 50 000 modules ce qui permet aux développeur de construire les solutions les plus efficace possible. Le NPM maintint les modules isolés des autres projets, ce qui permet d'éviter les conflits de version.
+
+* 
+
+
 ***
 
 ## Frontend - ReactJs
