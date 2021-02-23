@@ -12,6 +12,20 @@ Pour le backend, nous avons décidé d'utiliser le framework NodeJs pour les rai
 
 * NodeJs permet d'avoir des performances optimales. Le fonctionnement de NodeJs est basé sur une boucle événementielle lui permettant de supporter de fortes montées en chage. L'utilisation de NodeJs en tant que serveur web permet de traiter un gros volume de requêtes simultanement de manière efficace.
 
+* NodeJS est une technologie stable qui est utilisé et éprouvée par des géants du web tel que Netflix, Trello, Paypal, LinkedIn, Walmart,... Une politique stricte concernant les mise à jour et le suivi de version en font une technologie stable et solide.
+
+Les inconvéniants de NodeJs sont les suivants:
+
+* Un changement fréqunts des API et un manque de stabilité qui accompagne ses changements.
+
+* Manque de soutient de la bibliothèque
+
+* Les application voulant êtr évolutive nécessite d'utiliser un modèle de programmation asynchrone qui est plus complexe à apprendre.
+
+Les alterniatives à NodeJs sont les suivantes:
+
+* Bootstrap
+* Vue 
 
 ***
 
