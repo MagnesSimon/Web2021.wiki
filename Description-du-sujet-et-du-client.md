@@ -4,6 +4,8 @@ Dans le carde du cours de développement web, nous avons contacté la boulangeri
 
 # Description du projet
 
-L'objectif du projet est d'offrir une interface web permettant aux utilisateurs d'accéder à un formulaire de commande, en plus de cela, le site donnera également différentes informations, comme les différents moyens de contact, les horaires, l'adresses. La page d'accueil sera esthétique et dans le thème de la boulangerie. Les différents articles seront affichés avec une image et le système de commande sera sous forme de panier que le client pourra remplir selon les articles qu'il aura lui-même décidé d'ajouter.
-
-Le patron de la boulangerie aura accès à une page réservé aux administrateurs, pour voir les commandes faites, annoncé les produits disponibles. Il aura aussi moyen de supprimé les commandes qui ont été clôturées.
+L'objectif du projet est d'offrir un site web.
+Dans celui-ci se trouvera une description de la boulangerie avec toutes les informations sur celle-ci (Horaires d'ouverture, présentation de la boulangerie, adresse, ...).<br>
+Sur ce site se trouvera une application permettant aux utilisateurs de faire des commandes en ligne. Une liste des produits seront disponible avec toutes les informations nécessaires à la commande. Les utilisateurs pourront alors sélectionner les produits désirés en quantité désirée. Les produits seront placé dans un panier et les utilisateurs pourront grâce à cela effectuer leurs commandes. <br>
+Le personnel de la boulangerie aura accès à un mode administrateur permettant de voir les commandes qui ont été effectuée et il pourra ainsi les traiter.
+Le mode administrateur permettra également de gérer le catalogue de produit proposé, modifié les prix, ajouter/supprimé des produits,... 
