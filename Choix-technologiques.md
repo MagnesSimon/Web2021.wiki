@@ -10,7 +10,7 @@ Pour le backend, nous avons décidé d'utiliser le framework NodeJs pour les rai
 
 * NodeJs possède une communauté très active, ce qui permet de trouver facilement et rapidement des solutions lorsque nous nous heurtons à un obstacle. De plus, NodeJs possède un gestionnaire de Node package (NPM) comprenant plus de 50 000 modules ce qui permet aux développeur de construire les solutions les plus efficace possible. Le NPM maintint les modules isolés des autres projets, ce qui permet d'éviter les conflits de version.
 
-* 
+* NodeJs permet d'avoir des performances optimales. Le fonctionnement de NodeJs est basé sur une boucle événementielle lui permettant de supporter de fortes montées en chage. L'utilisation de NodeJs en tant que serveur web permet de traiter un gros volume de requêtes simultanement de manière efficace.
 
 
 ***
