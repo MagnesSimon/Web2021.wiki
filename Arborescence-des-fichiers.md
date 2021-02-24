@@ -8,4 +8,8 @@ Nous avons décidé de séparé le code en 4 parties :
 
 # Arborescence du frontend
 
+![front](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Capture%20d%E2%80%99%C3%A9cran%20(299).png)
+
 # Arborescence du backend
+
+![back](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Capture%20d%E2%80%99%C3%A9cran%20(298).png)
