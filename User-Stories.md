@@ -17,6 +17,8 @@ Le design de cette page d'accueil sera moderne et joli.<br>
 _Critères d'acceptation_ <br>
 La connexion n'est pas obligatoire.<br>
 
+### Maquette
+![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Acceuil.PNG)
 </details>
 
 ***
