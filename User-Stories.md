@@ -95,6 +95,10 @@ Si l’adresse mail n’est pas connue, le site affiche un pop-up avec l’infor
 Si l’adresse est correcte, mais que le mot de passe est incorrect, le site affiche un pop-up avec l’information « mot de passe incorrect. ». <br>
 Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi et un bouton de déconnexion apparait.<br>
 Si je me connecte avec un compte dit "administrateur", je deviens un utilisateur de type "administrateur du site" et ai accès aux fonctionnalité réservée à ce type d'utilisateur.
+
+### Maquette
+![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Connexion.PNG)
+
 </details>
 
 ***
