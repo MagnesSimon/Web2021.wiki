@@ -24,7 +24,7 @@ Les inconvéniants de NodeJs sont les suivants:
 
 Les alternatives à NodeJs sont les suivantes:
 
-* Bootstrap
+* React
 * Vue 
 
 ***
