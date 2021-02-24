@@ -73,7 +73,10 @@ L'inscription se fait à l'aide d'un petit bouton indiquant son rôle en haut à
 L'adresse mail et le numéro de téléphone seront unique dans la base de données donc si l'un d'eux y est déjà présent, l'inscription sera refusée. <br>
 Si le formulaire n’est pas rempli correctement, le bouton "confirmer l'inscription" n’est pas cliquable. 
 En cas de problème au niveau de la complétion du formulaire, le site web affichera un pop-up contenant un message d’erreur.
-Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi 
+Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi.
+
+### Maquette
+![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Inscription.PNG)
 </details>
 
 ***
