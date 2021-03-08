@@ -13,3 +13,8 @@ Nous avons décidé de séparé le code en 4 parties :
 # Arborescence du backend
 
 ![back](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Capture%20d%E2%80%99%C3%A9cran%20(298).png)
+
+Dossier Configs : configuration de la base de données
+Dossier Controllers : Dossier qui traite les actions de l'utilisateur, modifie les données du modèle
+Dossier Models : Lien avec la base de données, action query de la base de données
+Dossier Routes : Chemin url des api
