@@ -17,8 +17,10 @@ Le design de cette page d'accueil sera moderne et joli.<br>
 _Critères d'acceptation_ <br>
 La connexion n'est pas obligatoire.<br>
 
-### Maquette
-![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Acceuil.PNG)
+_Scénario_ <br>
+En entrant l'url du site web, nous arrivons à la page d'accueil du site ressemblant à la maquette ci-dessous.
+![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Acceuil.PNG) <br>
+Cette page d'accueil sert de vitrine au site et ne présente que de quelques photo de produit et de l'horaire de la boulangerie, une description écrit de la boulangerie doit également être présent.
 </details>
 
 ***
@@ -32,6 +34,9 @@ Sur la haut de la page d'accueil, il y aura une barre de navigation contenant to
 _Critères d'acceptation_ <br>
 La barre de navigation doit toujours être présentes dans le haut de l'écran, même lorsque l'on scroll.<br>
 Si on essaie d'accéder à une page qui nécessite d'être connecté, on est redirigé vers la page de connexion, avec un message indiquant qu'il est nécessaire d'être connecté pour accéder à cette page.<br> 
+
+_Scénario_ <br>
+Je me trouve sur la page d'accueil et je souhaite m'inscrire, il suffit de cliquer sur "ïnscription" qui se trouve sur la barre de navigation en haut de la page pour arriver sur la page d'inscription.
 </details>
 
 ***
@@ -51,6 +56,9 @@ En haut de la page se trouve une barre de recherche permettant de chercher un ar
 _Critère d'acceptation:_<br>
 L'accès à cette fonctionnalités ne nécessite pas d'être connecté. <br>
 Sur la page d'accueil, un bouton "listes des articles " est présent. Lorsque l'on clique sur celui-ci, l'utilisateur est redirigé vers une nouvelle page affichant une liste reprenant tout les articles proposé à la vente et à la commande dans la boulangerie.
+
+_Scénario_ <br>
+En arrivant sur la page des articles, en tant que visiteur du site, je pourrais voir toutes les articles proposées sous forme de tableau de liste avec leur information à coté comme leur nom, une photo et le prix, si je suis un utilisateur, un bouton "+" sera présent pour ajouter l'article dans mon panier de commande.
 </details>
 
 ***
@@ -75,7 +83,8 @@ Si le formulaire n’est pas rempli correctement, le bouton "confirmer l'inscrip
 En cas de problème au niveau de la complétion du formulaire, le site web affichera un pop-up contenant un message d’erreur.
 Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi.
 
-### Maquette
+_Scénario_ <br>
+Je suis un visiteur du site et je souhaite m'inscrire pour obtenir toutes les fonctionnalités du site, j'arrive sur la page d'inscription du site qui ressemblera à la maquette ci-dessous et j'entrerais tous les champs puis je confirmerais les informations pour être inscrit. J'obtiendrai un pop-up de confirmation.
 ![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Inscription.PNG)
 </details>
 
@@ -96,7 +105,8 @@ Si l’adresse est correcte, mais que le mot de passe est incorrect, le site aff
 Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi et un bouton de déconnexion apparait.<br>
 Si je me connecte avec un compte dit "administrateur", je deviens un utilisateur de type "administrateur du site" et ai accès aux fonctionnalité réservée à ce type d'utilisateur.
 
-### Maquette
+_Scénario_ <br>
+Je me suis inscrit au site et je souhaite me connecté, la page sera semblable à la maquette ci-dessous, j'entre les information correspondant à mon compte et je valide, j'obtiendrais un pop-up de confirmation et je serai redirigé à la page d'accueil mais en tant qu'utilisateur connecté.
 ![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Connexion.PNG)
 
 </details>
@@ -113,6 +123,9 @@ Depuis la page "liste des articles", un bouton "+" est présent à coté de chaq
 
 _Critère d'acceptation:_<br>
 Si, lors de l'interaction avec le bouton servant à la confirmation de l'ajout au panier, l'utilisateur n'est pas connecté, il est redirigé vers la page de connexion afin de se connecter. Lorsque la connexion est validée, il est redirigé vers la page de la liste des articles et sa sélection pour son panier à été prise en compte.
+
+_Scénario_ <br>
+Je souhaite ajouter au panier, il suffit de me connecter si j'ai un compte, d'aller à la page des articles et de cliquer sur un bouton "+" se trouvant à côté des articles que je souhaite acheter.
 </details>
 
 ***
@@ -132,6 +145,9 @@ _Critères d'acceptation_ <br>
 L'utilisateur doit être connecté. <br>
 Le panier doit contenir au moins un élément. <br>
 Un tranche horaire doit être sélectionnée afin de pouvoir cliqué sur le bouton "Valider".
+
+_Scénario_ <br>
+Je suis sur de vouloir acheter les produits mis dans mon panier, il suffit d'appuyer sur le bouton valider de mon panier qui se trouve sur la barre de navigation et ma commande sera valider, il suffira ensuite d'aller chercher et payer ma commande en allant dans la boulangerie.
 </details>
 
 ***
@@ -155,6 +171,9 @@ _Critère d'acceptation:_ <br>
 Cette fonctionnalité est accessible et visible uniquement pour les utilisateurs connecté en mode administrateur.<br>
 Le nom de l'article ne doit pas être déjà existant dans la liste d'article.<br>
 Touts les champs du formulaire doivent être remplis avec le bon type de données (int, char, ...).<br>
+
+_Scénario_ <br>
+En me connectant avec un compte administrateur, j'aurai comme option dans la barre de navigation un bouton me permettant d'aller sur une page qui me permet d 'entrer des informations des articles, en validant les informations, l'articles sera ajouté sur la liste.
 </details> 
 
 ***
@@ -170,6 +189,9 @@ En mode administrateur, lorsque je suis  sur la page "Liste des articles", si je
 _Critères d'acceptation:_ <br>
 Cette fonctionnalité n'est accessible qu'en "mode administrateur".<br>
 Lorsqu'un article est supprimé, il n'apparait plus dans la liste des articles.<br>
+
+_Scénario_ <br>
+sur la page de commande, un bouton "supprimer" sera présent à côté des articles pour les supprimer, en cliquant sur ce bouton un pop-up de validation apparait et l'article sera supprimé.
 </details>
 
 ***
@@ -194,6 +216,9 @@ Lorsque l'administrateur clique sur une commande, une fenêtre s'ouvre affichant
 _Critères d'acceptation_ <br>
 L'utilisateur doit être connecté avec un compte administrateur pour accéder à l'onglet "Liste des commandes". <br>
 
+_Scénario_ <br>
+En allant sur la page des commandes, l'administrateur pourra voir un historique de toutes les commandes faite.
+
 </details>
 
 ***
@@ -212,6 +237,9 @@ Dans la liste des commande, lorsque l'on clique sur la case "état de la command
 _Critères d'acceptation:_ <br>
 De base, les nouvelles commandes sont dans l'état "Non préparée".
 Chaque jour, à une heure précise (fermeture de la boulangerie), les commandes dans l'état "Retirée par le client" sont supprimées du système.
+
+_Scénario_ <br>
+L'administrateur pourra changer les états des commandes avec un bouton qui affichera plusieurs choix d'état.
 
 </details>
 
