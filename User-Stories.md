@@ -85,7 +85,7 @@ Lors de l’envoi, un pop-up avec le message « inscription complété. » et lo
 
 _Scénario_ <br>
 Je suis un visiteur du site et je souhaite m'inscrire pour obtenir toutes les fonctionnalités du site, j'arrive sur la page d'inscription du site qui ressemblera à la maquette ci-dessous et j'entrerais tous les champs puis je confirmerais les informations pour être inscrit. J'obtiendrai un pop-up de confirmation.
-![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Inscription.PNG)
+![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Inscription.PNG?raw=true)
 </details>
 
 ***
@@ -107,7 +107,7 @@ Si je me connecte avec un compte dit "administrateur", je deviens un utilisateur
 
 _Scénario_ <br>
 Je me suis inscrit au site et je souhaite me connecté, la page sera semblable à la maquette ci-dessous, j'entre les information correspondant à mon compte et je valide, j'obtiendrais un pop-up de confirmation et je serai redirigé à la page d'accueil mais en tant qu'utilisateur connecté.
-![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Connexion.PNG)
+![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Connexion.PNG?raw=true)
 
 </details>
 
