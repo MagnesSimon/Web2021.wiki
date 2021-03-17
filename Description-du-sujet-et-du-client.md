@@ -9,3 +9,7 @@ Dans celui-ci se trouvera une description de la boulangerie avec toutes les info
 Sur ce site se trouvera une application permettant aux utilisateurs de faire des commandes en ligne. Une liste des produits seront disponible avec toutes les informations nécessaires à la commande. Les utilisateurs pourront alors sélectionner les produits désirés en quantité désirée. Les produits seront placé dans un panier et les utilisateurs pourront grâce à cela effectuer leurs commandes. <br>
 Le personnel de la boulangerie aura accès à un mode administrateur permettant de voir les commandes qui ont été effectuée et il pourra ainsi les traiter.
 Le mode administrateur permettra également de gérer le catalogue de produit proposé, modifié les prix, ajouter/supprimé des produits,... 
+
+# Méthode de travail du GitHub
+
+Chacun travaille sur sa propre branche "prénom de la personne" sur son userstory, une fois l'étape fini, celui-ci merge sa branche sur la branche principal "master".
