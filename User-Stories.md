@@ -18,6 +18,9 @@ _Critères d'acceptation_ <br>
 La connexion n'est pas obligatoire.<br>
 
 _Scénario_ <br>
+Étant donné que je suis un utilisateur lorsque je parcours la liste alors elle est affiché.
+
+_Description_ <br>
 En entrant l'url du site web, nous arrivons à la page d'accueil du site ressemblant à la maquette ci-dessous.
 Cette page d'accueil sert de vitrine au site et ne présente que de quelques photo de produit et de l'horaire de la boulangerie, une description écrit de la boulangerie doit également être présent.
 ![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Acceuil.PNG?raw=true)
