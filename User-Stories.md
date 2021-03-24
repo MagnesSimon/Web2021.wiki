@@ -51,11 +51,11 @@ La liste se présente sous la forme suivante: <br>
 pour chaque article, il y a une image, avec le nom de l'article en dessous, et le prix de l'article à coté du nom.<br>
 Un petit bouton "+" se trouve également à coté de l'image, l'utilité de celui-ci est détaillé dans la user storie 4.<br>
 En haut de la liste se trouve des onglets cliquable (un par catégorie) qui permettent de naviguer entre les différentes catégories d'articles (Pain, pâtisserie, viennoiserie, divers). <br>
-En haut de la page se trouve une barre de recherche permettant de chercher un article en particulier.
+En haut de la page se trouve une barre de recherche permettant de chercher un article en particulier. Une API articles sera nécessaire pour le fonctionnement de la page, obtenir les données via un GET sur "url/articles" renvoie toutes les informations nécessaire (nom de l'article, prix, catégorie de l'article, description et sa photo) sur toute les articles.
 
 _Critère d'acceptation:_<br>
 L'accès à cette fonctionnalités ne nécessite pas d'être connecté. <br>
-Sur la page d'accueil, un bouton "listes des articles " est présent. Lorsque l'on clique sur celui-ci, l'utilisateur est redirigé vers une nouvelle page affichant une liste reprenant tout les articles proposé à la vente et à la commande dans la boulangerie.
+Sur la page d'accueil, un bouton "listes des articles " est présent. Lorsque l'on clique sur celui-ci, l'utilisateur est redirigé vers une nouvelle page affichant une liste reprenant tout les articles proposé à la vente et à la commande dans la boulangerie. 
 
 _Scénario_ <br>
 En arrivant sur la page des articles, en tant que visiteur du site, je pourrais voir toutes les articles proposées sous forme de tableau de liste avec leur information à coté comme leur nom, une photo et le prix, si je suis un utilisateur, un bouton "+" sera présent pour ajouter l'article dans mon panier de commande.
