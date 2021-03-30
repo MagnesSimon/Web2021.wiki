@@ -38,8 +38,12 @@ _Critères d'acceptation_ <br>
 La barre de navigation doit toujours être présentes dans le haut de l'écran, même lorsque l'on scroll.<br>
 Si on essaie d'accéder à une page qui nécessite d'être connecté, on est redirigé vers la page de connexion, avec un message indiquant qu'il est nécessaire d'être connecté pour accéder à cette page.<br> 
 
+
 _Scénario_ <br>
-Je me trouve sur la page d'accueil et je souhaite m'inscrire, il suffit de cliquer sur "ïnscription" qui se trouve sur la barre de navigation en haut de la page pour arriver sur la page d'inscription.
+Étant donné que je suis un visiteur du site, lorsque je veux parcourir le site je souhaite une barre de navigation qui me permet d'accéder aux diffèrents fonctionnalités du site plus rapidement. 
+
+_Description_ <br>
+Je me trouve sur la page d'accueil et je souhaite m'inscrire, il suffit de cliquer sur "inscription" qui se trouve sur la barre de navigation en haut de la page pour arriver sur la page d'inscription.
 </details>
 
 ***
@@ -52,8 +56,7 @@ En tant qu'utilisateurs, je souhaite pouvoir visionner la liste des articles dis
 
 La liste se présente sous la forme suivante: <br>
 pour chaque article, il y a une image, avec le nom de l'article en dessous, et le prix de l'article à coté du nom.<br>
-Un petit bouton "+" se trouve également à coté de l'image, l'utilité de celui-ci est détaillé dans la user storie 4.<br>
-En haut de la liste se trouve des onglets cliquable (un par catégorie) qui permettent de naviguer entre les différentes catégories d'articles (Pain, pâtisserie, viennoiserie, divers). <br>
+Un petit bouton se trouve également à coté de l'image, l'utilité de celui-ci est détaillé dans la user storie 4.<br>
 En haut de la page se trouve une barre de recherche permettant de chercher un article en particulier. Une API articles sera nécessaire pour le fonctionnement de la page, obtenir les données via un GET sur "url/articles" renvoie toutes les informations nécessaire (nom de l'article, prix, catégorie de l'article, description et sa photo) sur toute les articles.
 
 _Critère d'acceptation:_<br>
@@ -61,7 +64,10 @@ L'accès à cette fonctionnalités ne nécessite pas d'être connecté. <br>
 Sur la page d'accueil, un bouton "listes des articles " est présent. Lorsque l'on clique sur celui-ci, l'utilisateur est redirigé vers une nouvelle page affichant une liste reprenant tout les articles proposé à la vente et à la commande dans la boulangerie. 
 
 _Scénario_ <br>
-En arrivant sur la page des articles, en tant que visiteur du site, je pourrais voir toutes les articles proposées sous forme de tableau de liste avec leur information à coté comme leur nom, une photo et le prix, si je suis un utilisateur, un bouton "+" sera présent pour ajouter l'article dans mon panier de commande.
+Étant donné que je suis un visiteur, lorsque j'arrive à cette page, je voudrai une liste qui s'affiche, lorsque je clique sur les différentes numéros de pages alors la liste s'actualise et change pour passer à la page souhaité.
+
+_Description_ <br>
+En arrivant sur la page des articles, en tant que visiteur du site, je pourrais voir toutes les articles proposées avec leur information à coté comme leur nom, une photo et le prix, si je suis un utilisateur, un bouton sera présent pour ajouter l'article dans mon panier de commande.
 ![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Commande.PNG?raw=true)
 </details>
 
@@ -88,6 +94,9 @@ En cas de problème au niveau de la complétion du formulaire, le site web affic
 Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi.
 
 _Scénario_ <br>
+Étant un visiteur du site et souhaitant avoir un compte, lorsque je remplie le formulaire d'inscription et que je confirme alors je suis inscrit avec le compte que j'ai choisi.
+
+_Description_ <br>
 Je suis un visiteur du site et je souhaite m'inscrire pour obtenir toutes les fonctionnalités du site, j'arrive sur la page d'inscription du site qui ressemblera à la maquette ci-dessous et j'entrerais tous les champs puis je confirmerais les informations pour être inscrit. J'obtiendrai un pop-up de confirmation.
 ![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Inscription.PNG?raw=true)
 </details>
@@ -110,6 +119,9 @@ Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lo
 Si je me connecte avec un compte dit "administrateur", je deviens un utilisateur de type "administrateur du site" et ai accès aux fonctionnalité réservée à ce type d'utilisateur.
 
 _Scénario_ <br>
+Étant donné que je possède normalement un compte et voulant m'y connecté, lorsque je remplie mon mail et mon mot de passe correspondant alors je suis connecté avec mon compte.
+
+_Description_ <br>
 Je me suis inscrit au site et je souhaite me connecté, la page sera semblable à la maquette ci-dessous, j'entre les information correspondant à mon compte et je valide, j'obtiendrais un pop-up de confirmation et je serai redirigé à la page d'accueil mais en tant qu'utilisateur connecté.
 ![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Connexion.PNG?raw=true)
 
@@ -128,7 +140,7 @@ Depuis la page "liste des articles", un bouton "+" est présent à coté de chaq
 _Critère d'acceptation:_<br>
 Si, lors de l'interaction avec le bouton servant à la confirmation de l'ajout au panier, l'utilisateur n'est pas connecté, il est redirigé vers la page de connexion afin de se connecter. Lorsque la connexion est validée, il est redirigé vers la page de la liste des articles et sa sélection pour son panier à été prise en compte.
 
-_Scénario_ <br>
+_Description_ <br>
 Je souhaite ajouter au panier, il suffit de me connecter si j'ai un compte, d'aller à la page des articles et de cliquer sur un bouton "+" se trouvant à côté des articles que je souhaite acheter.
 </details>
 
@@ -150,7 +162,7 @@ L'utilisateur doit être connecté. <br>
 Le panier doit contenir au moins un élément. <br>
 Un tranche horaire doit être sélectionnée afin de pouvoir cliqué sur le bouton "Valider".
 
-_Scénario_ <br>
+_Description_ <br>
 Je suis sur de vouloir acheter les produits mis dans mon panier, il suffit d'appuyer sur le bouton valider de mon panier qui se trouve sur la barre de navigation et ma commande sera valider, il suffira ensuite d'aller chercher et payer ma commande en allant dans la boulangerie.
 </details>
 
@@ -176,7 +188,7 @@ Cette fonctionnalité est accessible et visible uniquement pour les utilisateurs
 Le nom de l'article ne doit pas être déjà existant dans la liste d'article.<br>
 Touts les champs du formulaire doivent être remplis avec le bon type de données (int, char, ...).<br>
 
-_Scénario_ <br>
+_Description_ <br>
 En me connectant avec un compte administrateur, j'aurai comme option dans la barre de navigation un bouton me permettant d'aller sur une page qui me permet d 'entrer des informations des articles, en validant les informations, l'articles sera ajouté sur la liste.
 </details> 
 
@@ -194,7 +206,7 @@ _Critères d'acceptation:_ <br>
 Cette fonctionnalité n'est accessible qu'en "mode administrateur".<br>
 Lorsqu'un article est supprimé, il n'apparait plus dans la liste des articles.<br>
 
-_Scénario_ <br>
+_Description_ <br>
 sur la page de commande, un bouton "supprimer" sera présent à côté des articles pour les supprimer, en cliquant sur ce bouton un pop-up de validation apparait et l'article sera supprimé.
 </details>
 
@@ -220,7 +232,7 @@ Lorsque l'administrateur clique sur une commande, une fenêtre s'ouvre affichant
 _Critères d'acceptation_ <br>
 L'utilisateur doit être connecté avec un compte administrateur pour accéder à l'onglet "Liste des commandes". <br>
 
-_Scénario_ <br>
+_Description_ <br>
 En allant sur la page des commandes, l'administrateur pourra voir un historique de toutes les commandes faite.
 
 </details>
@@ -242,7 +254,7 @@ _Critères d'acceptation:_ <br>
 De base, les nouvelles commandes sont dans l'état "Non préparée".
 Chaque jour, à une heure précise (fermeture de la boulangerie), les commandes dans l'état "Retirée par le client" sont supprimées du système.
 
-_Scénario_ <br>
+_Description_ <br>
 L'administrateur pourra changer les états des commandes avec un bouton qui affichera plusieurs choix d'état.
 
 </details>
