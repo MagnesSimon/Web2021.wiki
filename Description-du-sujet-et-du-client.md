@@ -10,7 +10,3 @@ Sur ce site se trouvera une application permettant aux utilisateurs de faire des
 Le personnel de la boulangerie aura accès à un mode administrateur permettant de voir les commandes qui ont été effectuée et il pourra ainsi les traiter.
 Le mode administrateur permettra également de gérer le catalogue de produit proposé, modifié les prix, ajouter/supprimé des produits,... 
 
-# Méthode de travail
-
-Chacun travaille sur sa propre branche "prénom de la personne" sur son userstory, une fois l'étape fini, celui-ci merge sa branche sur la branche principal "master".<br>
-On se réunit chaque semaine le lundi ou/et le mardi pour faire un résumé de ce qu'on a fait pendant la semaine et on travail également ensemble (souvent en pair programming).
