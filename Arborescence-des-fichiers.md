@@ -9,6 +9,8 @@ Nous avons décidé de séparé le code en 4 parties :
 # Arborescence du frontend
 
 ![front](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Capture%20d%E2%80%99%C3%A9cran%20(299).png)
+![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/component.png?raw=true)
+Dans le frontend, il existe un dossier src qui contient un dossier boulangerie pour les images du site comme la bannière et un dossier components qui contient plusieurs sous-dossiers des différents components qu'on a besoin.
 
 # Arborescence du backend
 
