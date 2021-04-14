@@ -10,3 +10,5 @@ Avant de commencer à développer notre projet, nous avons tous suivi deux forma
 [Pagination](https://medium.com/how-to-react/create-pagination-in-reactjs-e4326c1b9855)<br>
 [Bootstrap table](https://bootstrap-table.com/)<br>
 [API -NodeJs](https://bezkoder.com/node-js-rest-api-express-mysql/)<br>
+[Documentation react](https://fr.reactjs.org/)
+[StackOverflow](https://stackoverflow.com/)
