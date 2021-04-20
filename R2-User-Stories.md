@@ -177,17 +177,24 @@ En tant que visiteur, je souhaite envoyer un message en cas de problème ou de b
 <details>
 <summary>Détails</summary>
 
-Dans la page de contact, lorsque l'on clique sur la case "état de la commande", une fenêtre apparait avec un champ radio avec trois possibilités:
-* Non préparée
-* Prête
-* Retirée par le client
+Une page de contact sera présent avec un formulaire qui demanderont les informations suivante :
+
+-nom/prénom
+-adresse mail
+-message
 
 _Critères d'acceptation:_ <br>
-De base, les nouvelles commandes sont dans l'état "Non préparée".
-Chaque jour, à une heure précise (fermeture de la boulangerie), les commandes dans l'état "Retirée par le client" sont supprimées du système.
+La page de contact sera accessible via un bouton contact présent sur la barre de navigation, il redirigera vers une page présentant un formulaire où l'utilisateurs peut encoder les informations suivante:
+*Nom/Prénom
+*Adresse mail
+*Un message
+Il ne faudra pas être connecté pour pouvoir envoyer un message, lorsque qu'on clique sur submit le message sera envoyé avoir l'adresse et le prenom et nom sur notre adresse mail, et un pop up avec "message envoyé s'affichera.
+
+_Scnénario_ <br>
+En tant que  un visiteur du site,je souhaite pouvoir envoyer un message en cas de problème ou de bug rencontré sur le site sans devoir me connecter et sans devoir m'inscrire, en cliquant sur le bouton confirmer 
 
 _Description_ <br>
-L'administrateur pourra changer les états des commandes avec un bouton qui affichera plusieurs choix d'état.
+Je suis visiteur du site je souhaite reporter un bug ou envoyer un message en cas de problème, j'arrive sur la page de contact et je remplie de le formulaire et je confirmerai l'envoie, j'obtiendrai un pop-up "message envoyé" 
 
 </details>
 
