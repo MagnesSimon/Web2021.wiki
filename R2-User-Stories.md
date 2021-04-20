@@ -135,13 +135,16 @@ En tant qu'utilisateur, je souhaite pouvoir, depuis la liste des articles , ajou
 <details>
 <summary>Détails</summary>
 
-Depuis la page "liste des articles", un bouton "+" est présent à coté de chaque article, lors du clic sur un de ces boutons, une petite fenêtre se dévoile permettant d'entré une quantité à commander ainsi qu'un champ ou il est possible de laisser un commentaire si voulu. Un bouton "confirmer" est présent et a pour but de valider l'ajout au panier.
+Depuis la page "liste des articles", un bouton "ajout de panier" est présent à coté de chaque article, lors du clic sur un de ces boutons, un texte s'affiche pendant quelques secondes pour confirmer l'ajout de l'article au panier et notifier l'utilisateur que l'article a bien été ajouté.
 
 _Critère d'acceptation:_<br>
-Si, lors de l'interaction avec le bouton servant à la confirmation de l'ajout au panier, l'utilisateur n'est pas connecté, il est redirigé vers la page de connexion afin de se connecter. Lorsque la connexion est validée, il est redirigé vers la page de la liste des articles et sa sélection pour son panier à été prise en compte.
+Le bouton "ajout de panier" n'est pas affiché si l'utilisateur n'est pas connecté à un compte.
+
+_Scénario_ <br>
+Étant donné que je suis un utilisateur du site, lorsque je veux ajouter un article dans mon panier je souhaite bouton à côté de l'articles en question qui me permet d'ajouter l'article au panier. Une fois le bouton cliqué, un texte apparaît pour m'indiquer l'ajout.
 
 _Description_ <br>
-Je souhaite ajouter au panier, il suffit de me connecter si j'ai un compte, d'aller à la page des articles et de cliquer sur un bouton "+" se trouvant à côté des articles que je souhaite acheter.
+Je souhaite ajouter au panier, il suffit de me connecter si j'ai un compte, d'aller à la page des articles et de cliquer sur un bouton "ajout de panier" se trouvant à côté des articles que je souhaite acheter.
 </details>
 
 ***
