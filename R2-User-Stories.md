@@ -184,10 +184,10 @@ Une page de contact sera présent avec un formulaire qui demanderont les informa
 -message
 
 _Critères d'acceptation:_ <br>
-La page de contact sera accessible via un bouton contact présent sur la barre de navigation, il redirigera vers une page présentant un formulaire où l'utilisateurs peut encoder les informations suivante:
-*Nom/Prénom
-*Adresse mail
-*Un message
+La page de contact sera accessible via un bouton contact présent sur la barre de navigation, il redirigera vers une page présentant un formulaire où l'utilisateurs peut encoder les informations suivante: <br>
+* Nom/Prénom
+* Adresse mail
+* Un message
 Il ne faudra pas être connecté pour pouvoir envoyer un message, lorsque qu'on clique sur submit le message sera envoyé avoir l'adresse et le prenom et nom sur notre adresse mail, et un pop up avec "message envoyé s'affichera.
 
 _Scnénario_ <br>
