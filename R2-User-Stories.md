@@ -171,29 +171,25 @@ Je suis sur de vouloir acheter les produits mis dans mon panier, il suffit d'app
 
 ***
 
-### _**US08: Ajout d'article à la liste**_<br>
-En tant qu'administrateur du site, je souhaite pouvoir ajouter un article dans la liste des articles déjà existant afin de proposer plus de choix à mes clients.
+### _**US08: Page de contact**_<br>
+En tant que visiteur, je souhaite envoyer un message en cas de problème ou de bug rencontré sur le site.
 
 <details>
 <summary>Détails</summary>
 
-Lorsque l'utilisateur est sur la page "Liste des article", un bouton "ajouter article" est présent. Lorsque l'on interagit avec ce bouton, un formulaire apparaît avec les champs suivants: 
-* Nom de l'article
-* Description de l'article
-* Photo de l'article
-* Prix 
-* Catégorie
+Dans la page de contact, lorsque l'on clique sur la case "état de la commande", une fenêtre apparait avec un champ radio avec trois possibilités:
+* Non préparée
+* Prête
+* Retirée par le client
 
-Un bouton "valider" est présent au bas du formulaire et permet de valider l'ajout de l'article dans la liste.
-
-_Critère d'acceptation:_ <br>
-Cette fonctionnalité est accessible et visible uniquement pour les utilisateurs connecté en mode administrateur.<br>
-Le nom de l'article ne doit pas être déjà existant dans la liste d'article.<br>
-Touts les champs du formulaire doivent être remplis avec le bon type de données (int, char, ...).<br>
+_Critères d'acceptation:_ <br>
+De base, les nouvelles commandes sont dans l'état "Non préparée".
+Chaque jour, à une heure précise (fermeture de la boulangerie), les commandes dans l'état "Retirée par le client" sont supprimées du système.
 
 _Description_ <br>
-En me connectant avec un compte administrateur, j'aurai comme option dans la barre de navigation un bouton me permettant d'aller sur une page qui me permet d 'entrer des informations des articles, en validant les informations, l'articles sera ajouté sur la liste.
-</details> 
+L'administrateur pourra changer les états des commandes avec un bouton qui affichera plusieurs choix d'état.
+
+</details>
 
 ***
 
@@ -263,22 +259,3 @@ L'administrateur pourra changer les états des commandes avec un bouton qui affi
 </details>
 
 ***
-### _**US12: Page de contact**_<br>
-En tant que visiteur, je souhaite envoyer un message en cas de problème ou de bug rencontré sur le site.
-
-<details>
-<summary>Détails</summary>
-
-Dans la page de contact, lorsque l'on clique sur la case "état de la commande", une fenêtre apparait avec un champ radio avec trois possibilités:
-* Non préparée
-* Prête
-* Retirée par le client
-
-_Critères d'acceptation:_ <br>
-De base, les nouvelles commandes sont dans l'état "Non préparée".
-Chaque jour, à une heure précise (fermeture de la boulangerie), les commandes dans l'état "Retirée par le client" sont supprimées du système.
-
-_Description_ <br>
-L'administrateur pourra changer les états des commandes avec un bouton qui affichera plusieurs choix d'état.
-
-</details>
