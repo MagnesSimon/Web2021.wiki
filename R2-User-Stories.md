@@ -263,3 +263,22 @@ L'administrateur pourra changer les états des commandes avec un bouton qui affi
 </details>
 
 ***
+### _**US12: Page de contact**_<br>
+En tant que visiteur, je souhaite envoyer un message en cas de problème ou de bug rencontré sur le site.
+
+<details>
+<summary>Détails</summary>
+
+Dans la page de contact, lorsque l'on clique sur la case "état de la commande", une fenêtre apparait avec un champ radio avec trois possibilités:
+* Non préparée
+* Prête
+* Retirée par le client
+
+_Critères d'acceptation:_ <br>
+De base, les nouvelles commandes sont dans l'état "Non préparée".
+Chaque jour, à une heure précise (fermeture de la boulangerie), les commandes dans l'état "Retirée par le client" sont supprimées du système.
+
+_Description_ <br>
+L'administrateur pourra changer les états des commandes avec un bouton qui affichera plusieurs choix d'état.
+
+</details>
