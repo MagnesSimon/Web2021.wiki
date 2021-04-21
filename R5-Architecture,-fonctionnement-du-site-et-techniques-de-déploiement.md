@@ -27,3 +27,5 @@ Dossier Routes : Chemin url des api<br>
 ***
 
 ## Techniques de déploiement
+
+Déploiment sur un VPS, le frontend et le backend tournent h24 avec pm2.
