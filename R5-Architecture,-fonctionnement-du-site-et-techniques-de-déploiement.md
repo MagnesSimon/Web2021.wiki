@@ -24,6 +24,8 @@ Dossier Routes : Chemin url des api<br>
 
 ## Fonctionnement du site
 
+Aller dans le dossier frontend (bakery) et lancer la commande "npm start" et pour faire tourner le backend, aller dans le dossier backend (backend) et lancer la commande node/nodemon index.js.
+
 ***
 
 ## Techniques de déploiement
