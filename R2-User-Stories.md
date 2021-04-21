@@ -190,13 +190,13 @@ La page de contact sera accessible via un bouton contact présent sur la barre d
 * Adresse mail
 * Un message
 
-Il ne faudra pas être connecté pour pouvoir envoyer un message, lorsque qu'on clique sur submit le message sera envoyé avoir l'adresse et le prenom et nom sur notre adresse mail, et un pop up avec "message envoyé s'affichera.
+Il ne faudra pas être connecté pour pouvoir envoyer un message, lorsque qu'on clique sur submit le message sera envoyé avec l'adresse et le prenom et nom sur notre adresse mail, et un pop up avec "message envoyé s'affichera.
 
 _Scnénario_ <br>
-En tant que  un visiteur du site,je souhaite pouvoir envoyer un message en cas de problème ou de bug rencontré sur le site sans devoir me connecter et sans devoir m'inscrire, en cliquant sur le bouton confirmer 
+En tant que  un visiteur du site, je souhaite pouvoir envoyer un message en cas de problème ou de bug rencontré sur le site sans devoir me connecter et sans devoir m'inscrire, en cliquant sur le bouton confirmer 
 
 _Description_ <br>
-Je suis visiteur du site je souhaite reporter un bug ou envoyer un message en cas de problème, j'arrive sur la page de contact et je remplie de le formulaire et je confirmerai l'envoie, j'obtiendrai un pop-up "message envoyé" 
+Je suis visiteur du site je souhaite reporter un bug ou envoyer un message en cas de problème, j'arrive sur la page de contact et je remplirai le formulaire et je confirmerai l'envoie, j'obtiendrai un pop-up "message envoyé" 
 
 </details>
 
