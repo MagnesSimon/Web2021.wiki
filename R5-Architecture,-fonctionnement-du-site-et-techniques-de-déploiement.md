@@ -24,6 +24,7 @@ Dossier Routes : Chemin url des api<br>
 
 ## Fonctionnement du site
 
+Pour faire tourner le site, il faut lancer à la fois le frontend et le backend en même temps.
 Aller dans le dossier frontend (bakery) et lancer la commande "npm start" et pour faire tourner le backend, aller dans le dossier backend (backend) et lancer la commande node/nodemon index.js.
 
 ***
