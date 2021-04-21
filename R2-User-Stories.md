@@ -179,9 +179,9 @@ En tant que visiteur, je souhaite envoyer un message en cas de problème ou de b
 
 Une page de contact sera présent avec un formulaire qui demanderont les informations suivante :
 
--nom/prénom
--adresse mail
--message
+* nom/prénom
+* adresse mail
+* message
 
 _Critères d'acceptation:_ <br>
 La page de contact sera accessible via un bouton contact présent sur la barre de navigation, il redirigera vers une page présentant un formulaire où l'utilisateurs peut encoder les informations suivante: <br>
