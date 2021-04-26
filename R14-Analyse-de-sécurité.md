@@ -1,1 +1,1 @@
-*A faire*
+VPS sécuriser avec un mot de passe et un nom d'utilisateur, la base de données MySQL est également sécuriser avec un mot de passe.
