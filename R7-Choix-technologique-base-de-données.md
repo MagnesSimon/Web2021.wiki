@@ -15,5 +15,5 @@ Pour la base de données, nous avons choisit d'utiliser MySQL pour les raisons s
 
 Les alternatives sont les suivantes:
 
-* MongoDB
+* MongoDB (meilleur alternative pour MERN stack)
 * Postgre SQL
