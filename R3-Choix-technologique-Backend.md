@@ -24,5 +24,5 @@ Les inconvéniants de NodeJs sont les suivants:
 
 Les alternatives à NodeJs sont les suivantes:
 
-* React
-* Vue 
+* Python : Django, Flask
+* PHP : Laravel, Symphony
