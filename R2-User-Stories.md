@@ -68,7 +68,6 @@ _Scénario_ <br>
 
 _Description_ <br>
 En arrivant sur la page des articles, en tant que visiteur du site, je pourrais voir toutes les articles proposées avec leur information à coté comme leur nom, une photo et le prix, si je suis un utilisateur, un bouton sera présent pour ajouter l'article dans mon panier de commande.
-![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Commande.PNG?raw=true)
 </details>
 
 ***
