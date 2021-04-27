@@ -267,6 +267,8 @@ L'administrateur pourra changer les états des commandes avec un bouton qui affi
 
 </details>
 
+***
+
 ### _**US12 : captcha pour contact**_<br>
 En tant qu'administrateur du site je veux des captcha pour contact, pour ne pas me faire spam
 
@@ -280,6 +282,7 @@ Tant que la catpcha est pas validé, on ne peut pas envoyer le message
 
 </details>
 
+***
 
 ### _**US13 : filtre pour la liste des articles**_<br>
 En tant que visiteur, je voudrai un moyen pour filtrer les différentes catégorie des articles pour trouver plus facilement les produits que je recherche.
@@ -293,4 +296,16 @@ _Critères d'acceptation:_ <br>
 La liste change selon la catégorie choisie.
 
 </details>
+
 ***
+
+### _**US14 : Retirer du panier**_<br>
+En tant qu'utilisateur connecté, je souhaite pouvoir retirer un article de mon panier afin de corriger ma commande.
+
+<details>
+<summary>Détails</summary>
+
+Lorsque l'on se trouve sur son panier, et qu'il y a des article dans ce panier, un bouton retirer du panier est présent. Lorsque je clique dur ce bouton, l'article sélectionné se retrouve enlever de mon panier. La page est rafraichie et le panier apparait sans l'article que j'ai enlever du panier.
+
+_Critère d'acceptation:_ <br>
+* Le panier ne doit pas être vide.
