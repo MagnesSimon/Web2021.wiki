@@ -267,4 +267,30 @@ L'administrateur pourra changer les états des commandes avec un bouton qui affi
 
 </details>
 
+### _**US12 : captcha pour contact**_<br>
+En tant qu'administrateur du site je veux des captcha pour contact, pour ne pas me faire spam
+
+<details>
+<summary>Détails</summary>
+
+Dans la page de contact, un captcha s'y trouve et doit être valider pour envoyer un message
+
+_Critères d'acceptation:_ <br>
+Tant que la catpcha est pas validé, on ne peut pas envoyer le message
+
+</details>
+
+
+### _**US13 : filtre pour la liste des articles**_<br>
+En tant que visiteur, je voudrai un moyen pour filtrer les différentes catégorie des articles pour trouver plus facilement les produits que je recherche.
+
+<details>
+<summary>Détails</summary>
+
+Sur la page article, des boutons radio s'y trouve et permettent de choisir les différentes catégories
+
+_Critères d'acceptation:_ <br>
+La liste change selon la catégorie choisie.
+
+</details>
 ***
