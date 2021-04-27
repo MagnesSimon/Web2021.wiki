@@ -21,4 +21,4 @@ ReactJs possède aussi des inconvénients:
 ReactJS n'est pas la seule possibilités pour développer son frontend, les alternatives suivantes s'offre à nous:
 
 * Angular
-* View
+* Vue
