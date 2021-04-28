@@ -15,5 +15,5 @@ Pour la base de données, nous avons choisit d'utiliser MySQL pour les raisons s
 
 Les alternatives sont les suivantes:
 
-* MongoDB (meilleur alternative pour MERN stack)
-* Postgre SQL
+* MongoDB (meilleur alternative pour MERN stack, grande performance, orienté document, système dynamique mais ne fonctionne pas avec des tables.) 
+* PostgreSQL (documentation complète, open source, utilise SQL, comptabilité avec plusieurs langages mais moins utilisé que MySQL et plus lent que celui-ci)
