@@ -12,3 +12,5 @@ Avant de commencer à développer notre projet, nous avons tous suivi deux forma
 [API -NodeJs](https://bezkoder.com/node-js-rest-api-express-mysql/)<br>
 [Documentation react](https://fr.reactjs.org/)
 [StackOverflow](https://stackoverflow.com/)
+[Test en react](https://fr.reactjs.org/docs/testing.html)
+[test-receipies](https://fr.reactjs.org/docs/testing-recipes.html)
