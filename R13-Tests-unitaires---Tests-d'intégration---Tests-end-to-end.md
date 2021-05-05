@@ -4,6 +4,8 @@ Test unitaire avec jest
 
 ![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/unittest.png)
 
+![](https://github.com/MagnesSimon/Web2021/blob/main/image/wiki/Capture%20d%E2%80%99%C3%A9cran%202021-05-05%20103914.png)
+
 ***
 
 ## Tests Postman
