@@ -1,1 +1,25 @@
+# Configuration serveur
+
+Le serveur que nous utilisons pour la base de données, le serveur web et Asterisk est le même. Il s'agit d'un serveur en linux (Ubuntu 18.04 LTS) hébergé chez OMGServ.<br>
+Nous avons choisis ce fournisseur car Gaëtan avait déjà un serveur chez eux et donc une réduction lorsque nous avons commandés.<br>
+Le serveur est relativement léger (2 Go RAM) et ne pourra pas soutenir une charge importante dans le cas où notre application serait commercialisée.
+
+Afin d'avoir un serveur toujours à jour, il est mis à jour tous les mercredis et redémarré juste après et ce afin qu'il soit pleinement opérationnel pour la démonstration ou le coaching du jeudi matin.
+
+Les différents programmes qui ont été installés sont : 
+- git (2.17.1)
+- nano (2.9.3)
+- nodeJS (12.16.0)
+- Angular (9.1.12)
+- fail2ban (0.10.2)
+- mysql-server (14.14)
+- apache2 (2.4.29)
+- docker (19.03.13)
+- asterisk (16.15.0)
+- jenkins (2.249.3)
+- java  (1.8.0_275)
+- certbot (0.27.0)
+
+# Sécurité
+
 VPS sécuriser avec un mot de passe et un nom d'utilisateur, la base de données MySQL est également sécuriser avec un mot de passe.
