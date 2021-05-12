@@ -1,7 +1,7 @@
 # Configuration serveur
 
 Le serveur que nous utilisons pour la base de données, le serveur web et Asterisk est le même. Il s'agit d'un serveur en linux (Ubuntu 18.04 LTS) hébergé chez OMGServ.<br>
-Nous avons choisis ce fournisseur car Gaëtan avait déjà un serveur chez eux et donc une réduction lorsque nous avons commandés.<br>
+Nous avons choisis ce fournisseur car on avait déjà un serveur chez eux et donc une réduction lorsque nous avons commandés.<br>
 Le serveur est relativement léger (2 Go RAM) et ne pourra pas soutenir une charge importante dans le cas où notre application serait commercialisée.
 
 Afin d'avoir un serveur toujours à jour, il est mis à jour tous les mercredis et redémarré juste après et ce afin qu'il soit pleinement opérationnel pour la démonstration ou le coaching du jeudi matin.
