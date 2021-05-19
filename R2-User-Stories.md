@@ -177,7 +177,7 @@ En tant que visiteur, je souhaite envoyer un message en cas de problème ou de b
 <details>
 <summary>Détails</summary>
 
-Une page de contact sera présent avec un formulaire qui demanderont les informations suivante :
+Une page de contact sera présent avec un formulaire qui demandera les informations suivante :
 
 * nom/prénom
 * adresse mail
