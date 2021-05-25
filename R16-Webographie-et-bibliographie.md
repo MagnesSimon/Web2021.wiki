@@ -25,5 +25,7 @@ Avant de commencer à développer notre projet, nous avons tous suivi deux forma
 [HTTP Get Request](https://www.youtube.com/watch?v=NEYrSUM4Umw)<br>
 [Index as Key](https://www.youtube.com/watch?v=xlPxnc5uUPQ)<br>
 [Authentification](https://stackoverflow.com/questions/60426338/react-js-how-to-handle-authentication)<br>
+[Pass value to method](https://stackoverflow.com/questions/29810914/react-js-onclick-cant-pass-value-to-method)<br>
+[State vs Props](https://stackoverflow.com/questions/27991366/what-is-the-difference-between-state-and-props-in-react)<br>
 
 
