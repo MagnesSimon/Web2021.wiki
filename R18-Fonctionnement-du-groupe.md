@@ -5,4 +5,4 @@ Nous nous attribuons entre nous une à deux user stories par personne. Lorsque n
 
 # Chose à améliorer
 
-Plus de travail de chaque membre du groupe, un calendrier commun pour trouver les jours disponible de tout le monde.
+Plus de travail de chaque membre du groupe, un calendrier commun pour trouver les jours disponible de tout le monde. Des membres plus actifs.
