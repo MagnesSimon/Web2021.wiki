@@ -15,3 +15,5 @@ Nous lui montrons également les maquettes du site web.
 ### Mardi 16/03/2021
 
 Simon Magnes rencontre le client afin de lui faire part de notre avancement. Nous essayons également de préciser certains besoins au niveau de la liste d'article et du panier avec lui.
+
+Depuis ce jour, nous n'avons plus d'interactions avec le client, il semblerait qu'il ne soit plus intéresser par le projet d'avoir un site web pour les commande en ligne de sa boulangerie.
