@@ -34,5 +34,3 @@ Tout les ports sont en TCP.<br>
 ![Port scanner](https://user-images.githubusercontent.com/50208294/102093886-f75f6880-3e21-11eb-94ac-1f264b9b25a1.PNG)
 
 Nous n'utilisons pas d'utilisateur root pour avoir accès à notre serveur mais un compte non administrateur. Pour pouvoir modifier le serveur, on doit passer par la commande _sudo_ .
-
-Pour la base de données, les mots de passe des utilisateurs sont hashés.
